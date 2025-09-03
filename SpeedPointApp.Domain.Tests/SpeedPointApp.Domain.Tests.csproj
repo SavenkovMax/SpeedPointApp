@@ -18,7 +18,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\SpeedPointApp.Application\SpeedPointApp.Application.csproj" />
-    <ProjectReference Include="..\SpeedPointApp\SpeedPointApp.Domain.csproj" />
+    <ProjectReference Include="..\SpeedPointApp.Domain\SpeedPointApp.Domain.csproj" />
   </ItemGroup>
 
 </Project>
